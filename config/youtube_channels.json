@@ -1,0 +1,12 @@
+{
+  "channels": [
+    {
+      "name": "OpenAI",
+      "handle": "@OpenAI"
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@Anthropic"
+    }
+  ]
+}
