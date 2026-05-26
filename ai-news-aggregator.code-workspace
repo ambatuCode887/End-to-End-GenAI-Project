@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": ".venv\\Scripts\\python.exe",
+    "files.exclude": {
+      "**/.venv": true,
+      "**/__pycache__": true
+    }
+  }
+}
